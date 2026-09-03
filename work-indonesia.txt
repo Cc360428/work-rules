@@ -9,3 +9,4 @@ payload:
   - "+.anthropic.com"
   - "+.claude.com"
   - "+.claude.ai"
+  - "+.sensortower.com"
