@@ -10,3 +10,4 @@ payload:
   - "+.claude.com"
   - "+.claude.ai"
   - "+.sensortower.com"
+  - "+.chatgpt.site"
