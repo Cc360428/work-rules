@@ -11,3 +11,4 @@ payload:
   - "+.claude.ai"
   - "+.sensortower.com"
   - "+.chatgpt.site"
+  - "+.qwen.com"
