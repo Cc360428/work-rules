@@ -12,3 +12,4 @@ payload:
   - "+.sensortower.com"
   - "+.chatgpt.site"
   - "+.qwen.com"
+  - "+.muse.ai"
