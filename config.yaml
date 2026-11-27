@@ -112,6 +112,7 @@ proxies:
 
 rules:
   # 白名单
+  - RULE-SET,work-proxy-ip,back
   - RULE-SET,work-singapore,Ind-1
   - RULE-SET,work-indonesia,Ind-1
   - RULE-SET,work-brail,brail-1
@@ -148,6 +149,13 @@ proxy-groups:
     work: 300 # 设置为 300 秒
     
 rule-providers:
+  work-proxy-ip:
+    type: http
+    behavior: ipcidr
+    url: "https://raw.githubusercontent.com/Cc360428/work-rules/main/work-proxy-ip.txt"
+    path: ./ruleset/work-proxy-ip.yaml
+    interval: 86400
+
   work-brail:
     type: http
     behavior: domain
