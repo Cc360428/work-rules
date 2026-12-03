@@ -13,3 +13,4 @@ payload:
   - "+.chatgpt.site"
   - "+.qwen.com"
   - "+.muse.ai"
+  - "+.googleapis.com"
